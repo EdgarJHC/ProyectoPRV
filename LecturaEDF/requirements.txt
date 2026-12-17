@@ -1,0 +1,7 @@
+numpy
+matplotlib
+scipy
+pyedflib
+neurokit2
+EMD-signal
+reportlab
